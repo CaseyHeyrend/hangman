@@ -14,6 +14,10 @@ This project aimed to enhance my Kotlin skills through the development of a simp
 - Programming Language: Kotlin
 - JDK: OpenJDK / Oracle JDK (Java Development Kit)
 - Libraries: Standard Kotlin libraries (kotlin.collections.listOf,kotlin.collections.mutableMapOf) for the wordbank
+- Kotlin is a cross-platform, statically typed programming language developed by JetBrains that compiles to the JVM, JavaScript, WebAssembly, and native code.
+# How to Run
+- kotlinc main.kt wordbank.kt -include-runtime -d main.jar
+- java -jar main.jar
 
 # Useful Websites
 
