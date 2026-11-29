@@ -4,8 +4,8 @@ import kotlin.collections.mutableMapOf
 // Word bank for the game
 // Val for the secret word
 // var for the player's score and number of guesses.
-val wordBank = mutableMapOf(
-    "Cookies" to listOf(
+val wordBank = mutableMapOf(//A changeable collection of key-value pairs
+    "Cookies" to listOf(//Stores a collection of items
         "CHOCOLATECHIP",// 1
         "SUGAR",// 2
         "SNICKERDOO",// 3
