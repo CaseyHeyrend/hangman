@@ -1,3 +1,5 @@
+// Author: Casey Heyrend
+// Hangman game in Kotlin
 fun main(){
     while (true){
     println("Welcome to Hangman the game!")

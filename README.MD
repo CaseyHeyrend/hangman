@@ -1,32 +1,27 @@
 # Overview
 
-{Important! Do not say in this section that this is college assignment. Talk about what you are trying to accomplish as a software engineer to further your learning.}
+I created a Hangman game in Kotlin to enhance my programming skills and gain a deeper understanding of the language's features. Players can choose a category and guess a hidden word, letter by letter. The available categories are Cookies, Video Games, Animals, Food and CSE. Each player can make up to six incorrect guesses before the game concludes.
 
-{Provide a description of the software that you wrote to demonstrate the Kotlin language.}
+This project aimed to enhance my Kotlin skills through the development of a simple interactive game. I focused on using variables, conditionals, loops, functions, and collections, while learning to organize code into separate files. My goal was to create an engaging experience for players rather than just displaying information in the terminal.
 
-{Describe your purpose for writing this software.}
-
-{Provide a link to your YouTube demonstration. It should be a 4-5 minute demo of the software running and a walkthrough of the code. Focus should be on sharing what you learned about the language syntax.}
-
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video]()
 
 # Development Environment
 
-{Describe the tools that you used to develop the software}
-
-{Describe the programming language that you used and any libraries.}
+- Visual Studio Code
+- Kotlin IDE
+- Kotlin Language
+- Programming Language: Kotlin
+- JDK: OpenJDK / Oracle JDK (Java Development Kit)
+- Libraries: Standard Kotlin libraries (kotlin.collections.listOf,kotlin.collections.mutableMapOf) for the wordbank
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
-
-- [Web Site Name](http://url.link.goes.here)
+- [Kotlin Documentation](https://kotlinlang.org/docs/home.html)
 - [Web Site Name](http://url.link.goes.here)
 
 # Future Work
 
-{Make a list of things that you need to fix, improve, and add in the future.}
-
-- Item 1
-- Item 2
-- Item 3
+- Add a visual Hangman drawing that changes with each incorrect guess.
+- Add game statistics to track wins and losses.
+- Add more categories and words to the word bank.
